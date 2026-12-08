@@ -45,7 +45,8 @@ console.log(AnsiParser.removeAnsi("\u001b[1m\u001b[38;5;231mHello\u001b[0m\u001b
 
 ## :memo: Documentation
 
-### `parse(input)`
+### `parse(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Parses the string containing ANSI styles.
 
 #### Params
@@ -68,7 +69,8 @@ Parses the string containing ANSI styles.
    ]
    ```
 
-### `getAtIndex(input, noAnsi, index)`
+### `getAtIndex(input, noAnsi, index)` <sup><small><kbd>function</kbd></small></sup>
+
 Returns the content and ANSI style at known index.
 
 #### Params
@@ -78,10 +80,12 @@ Returns the content and ANSI style at known index.
 
 #### Return
 - **Object** An object containing the following fields:
+
  - `style` (String): The ANSI style at provided index.
  - `content` (String): The content (character) at provided index.
 
-### `removeAnsi(input)`
+### `removeAnsi(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Removes ANSI styles from the input string.
 
 #### Params
@@ -90,7 +94,8 @@ Removes ANSI styles from the input string.
 #### Return
 - **String** The string without ANSI styles.
 
-### `stringify(arr)`
+### `stringify(arr)` <sup><small><kbd>function</kbd></small></sup>
+
 Stringifies an array of objects in the format defined by `AnsiParser`.
 
 #### Params
@@ -99,7 +104,8 @@ Stringifies an array of objects in the format defined by `AnsiParser`.
 #### Return
 - **String** The stringified input array.
 
-### `addChar(arr, c, s, e)`
+### `addChar(arr, c, s, e)` <sup><small><kbd>function</kbd></small></sup>
+
 Adds a new char into array.
 
 #### Params
